@@ -1,0 +1,5 @@
+name: AmongUs
+version: 2.4
+main: me.maciek014.amongus.AmongUsPlugin
+api-version: 1.21
+author: maciek14pas
